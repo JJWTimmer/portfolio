@@ -9,7 +9,7 @@ npm run dev              # development server
 npm run build            # static export to out/
 npm run lint             # ESLint (flat config; `next lint` was removed in Next 16)
 npm start                # serve out/ (must build first)
-npm run build:components # tsup → dist/, consumed by design-sync only
+npm run build:components # tsdown → dist/, consumed by design-sync only
 ```
 
 No test suite exists.
@@ -34,7 +34,7 @@ All content lives in `lib/data.ts` as typed arrays — skills, employers, projec
 
 ## Styling
 
-Tailwind CSS, dark slate theme (slate-900/950). Skills carry a semantic `layer` (`runtime` / `data` / `delivery`) that maps to an accent trio via `LAYERS` in `lib/data.ts` — amber, sky, emerald respectively. Don't hardcode accent classes; read them from `LAYERS`.
+Tailwind CSS, dark slate theme (slate-900/950). Skills carry a semantic `layer` (`tech` / `platform` / `skill`) that maps to an accent trio via `LAYERS` in `lib/data.ts` — amber, sky, emerald respectively. Don't hardcode accent classes; read them from `LAYERS`.
 
 `scroll-margin-top: 80px` on `section[id]` handles the fixed-nav offset — don't use JS for anchor scroll offsets.
 
@@ -46,7 +46,7 @@ Verify after touching it: `grep -r "mail@" out/` must return nothing.
 
 ## Design system sync
 
-`components/index.ts` → tsup → `dist/` → design-sync → a Claude Design project (id in `.design-sync/config.json`). The barrel and the `main`/`module`/`types` fields in package.json exist **only** for this; nothing in the app imports them.
+`components/index.ts` → tsdown → `dist/` → design-sync → a Claude Design project (id in `.design-sync/config.json`). The barrel and the `main`/`module`/`types` fields in package.json exist **only** for this; nothing in the app imports them.
 
 `.ds-sync/` is gitignored vendored tooling carrying a **local patch** without which every preview renders blank. If it's ever refreshed from upstream, reapply from `docs/design-sync/`. See `.design-sync/NOTES.md` for the full gotcha list.
 

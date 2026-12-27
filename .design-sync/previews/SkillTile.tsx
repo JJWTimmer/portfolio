@@ -8,7 +8,7 @@ const wrap = { background: '#0f172a', padding: 24, display: 'flex' } as const
 export function Expert() {
   return (
     <div style={wrap}>
-      <SkillTile skill={{ name: 'Java', level: 'Expert', years: 12, layer: 'runtime' }} />
+      <SkillTile skill={{ name: 'Java', level: 'Expert', years: 12, layer: 'tech' }} />
     </div>
   )
 }
@@ -16,7 +16,7 @@ export function Expert() {
 export function Advanced() {
   return (
     <div style={wrap}>
-      <SkillTile skill={{ name: 'PostgreSQL', level: 'Advanced', years: 10, layer: 'data' }} />
+      <SkillTile skill={{ name: 'PostgreSQL', level: 'Advanced', years: 10, layer: 'platform' }} />
     </div>
   )
 }
@@ -24,7 +24,7 @@ export function Advanced() {
 export function Intermediate() {
   return (
     <div style={wrap}>
-      <SkillTile skill={{ name: 'Terraform', level: 'Intermediate', years: 4, layer: 'delivery' }} />
+      <SkillTile skill={{ name: 'Terraform', level: 'Intermediate', years: 4, layer: 'skill' }} />
     </div>
   )
 }

@@ -1,4 +1,4 @@
-import { defineConfig } from "tsup"
+import { defineConfig } from "tsdown"
 
 export default defineConfig({
   entry: ["components/index.ts"],
@@ -9,5 +9,9 @@ export default defineConfig({
     },
   },
   outDir: "dist",
-  external: ["react", "react-dom", "next"],
+  deps: {
+    neverBundle: ["react", "react-dom", "next"],
+  },
+  clean: false,
+  target: false,
 })

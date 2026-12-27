@@ -10,7 +10,7 @@ Configured as a **static export** (`output: 'export'`) deployed automatically to
 - **Single Source of Truth**: All page content (profile, skills, employers, projects, education, certifications, and activities) is centrally typed in `lib/data.ts`.
 - **Client-Side Email Obfuscation**: Email address is base64-encoded and decoded client-side via `useSyncExternalStore` so plaintext never leaks into static HTML.
 - **Accessible Design**: Semantic HTML5 headings (`h1`, `h2`, `h3`), high-contrast dark theme, and `prefers-reduced-motion` support for animations.
-- **Dual Build Workflow**: Next.js builds the static web application to `out/`, while `tsup` compiles reusable components to `dist/` for design-sync tooling.
+- **Dual Build Workflow**: Next.js builds the static web application to `out/`, while `tsdown` compiles reusable components to `dist/` for design-sync tooling.
 
 ## Quick Start
 
@@ -45,13 +45,13 @@ npm run build:components
 │   ├── page.tsx         # Main portfolio page composition (Server Component)
 │   └── globals.css      # Tailwind directives, keyframes, blueprint-grid
 ├── components/          # Reusable UI components (Hero, NavHeader, SkillTile, etc.)
-│   └── index.ts         # Component barrel export for tsup build
+│   └── index.ts         # Component barrel export for tsdown build
 ├── lib/
 │   ├── data.ts          # Central data source (skills, experience, projects, etc.)
 │   └── useDecodedEmail.ts # Client hydration hook for obfuscated email
 ├── public/              # Static assets (images, CNAME)
 ├── .github/workflows/   # GitHub Actions CI/CD deployment pipeline
-├── tsup.config.ts       # Config for packaging components to dist/
+├── tsdown.config.ts     # Config for packaging components to dist/
 └── next.config.mjs      # Next.js static export configuration
 ```
 

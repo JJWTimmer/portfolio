@@ -4,7 +4,7 @@
   "pkg": "portfolio-jasper",
   "globalName": "PortfolioJasper",
   "buildCmd": "npm run build:components",
-  "cssEntry": "out/_next/static/chunks/0u1r2z6hdi98i.css",
+  "cssEntry": "out/_next/static/chunks/2i0y0zvn3di-i.css",
   "extraFonts": [
     "out/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff",
     "out/_next/static/media/GeistMonoVF-s.p.1lv5tp2fpjxdz.woff"
