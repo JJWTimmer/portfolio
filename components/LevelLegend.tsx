@@ -9,7 +9,7 @@ const ENTRIES: { label: string; filled: number; definition: string }[] = [
 
 export default function LevelLegend() {
   return (
-    <div className="grid gap-x-8 gap-y-2.5 sm:grid-cols-2 rounded border border-slate-800 bg-slate-900/60 px-[18px] py-4 mb-6">
+    <div className="grid gap-x-8 gap-y-2.5 sm:grid-cols-2 sm:grid-rows-2 sm:grid-flow-col rounded border border-slate-800 bg-slate-900/60 px-[18px] py-4 mb-6">
       {ENTRIES.map((e) => (
         <div key={e.label} className="flex items-start gap-3">
           <span className="flex gap-[3px] pt-[5px] shrink-0">
