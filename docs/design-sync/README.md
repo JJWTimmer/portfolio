@@ -37,7 +37,7 @@ point.
    ```bash
    npm run build:components
    node .ds-sync/package-build.mjs --config .design-sync/config.json \
-     --node-modules ./node_modules --out ./ds-bundle --entry ./dist/index.cjs
+     --node-modules ./node_modules --out ./ds-bundle --entry ./dist/index.js
    node .ds-sync/package-validate.mjs ./ds-bundle
    ```
    Expect `21/21 previews render cleanly`.

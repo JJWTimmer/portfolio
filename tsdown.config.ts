@@ -2,7 +2,10 @@ import { defineConfig } from "tsdown"
 
 export default defineConfig({
   entry: ["components/index.ts"],
-  format: ["esm", "cjs"],
+  // One ES module, so the icon library tree-shakes. Named .js because design-sync
+  // resolves default imports from Next wrongly in an .mjs entry.
+  format: ["esm"],
+  outExtensions: () => ({ js: ".js", dts: ".d.ts" }),
   dts: {
     compilerOptions: {
       incremental: false,

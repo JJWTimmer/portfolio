@@ -1,0 +1,6 @@
+/* The site sets these through next/font classes on <body>. Designs have no such
+   class, so without this every component falls back to a system font. */
+:root {
+  --font-geist-sans: "geistSans";
+  --font-geist-mono: "geistMono";
+}
