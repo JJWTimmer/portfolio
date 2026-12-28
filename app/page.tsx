@@ -99,7 +99,7 @@ export default function Portfolio() {
               href="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1F5lgbMGapUAlDsawPFXRKyjkCsq8SPttOux8bDDW3Aw&font=Default&lang=en-24hr&start_at_end=true&initial_zoom=2&height=650"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block mt-3.5 font-mono-geist text-xs tracking-wide text-slate-400 hover:text-sky-400 no-underline transition-colors"
+              className="inline-block py-3.5 -mb-3.5 font-mono-geist text-xs tracking-wide text-slate-400 hover:text-sky-400 no-underline transition-colors"
             >
               open in new tab ↗
             </a>

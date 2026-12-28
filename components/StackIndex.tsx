@@ -37,7 +37,7 @@ export default function StackIndex() {
                     >
                       <span className="font-mono-geist text-[13px] text-slate-200">{s.name}</span>
                       <span className="flex items-center gap-2.5">
-                        <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase text-slate-400">
+                        <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase whitespace-nowrap text-slate-400">
                           {s.years} yrs
                         </span>
                         <LevelSegments level={s.level} bg={meta.bg} />

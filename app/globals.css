@@ -38,8 +38,11 @@ section[id] {
   animation: ticker-scroll 42s linear infinite;
 }
 
-.ticker-track:hover {
-  animation-play-state: paused;
+/* Touch screens keep :hover after a tap, which would leave the ticker stuck. */
+@media (hover: hover) {
+  .ticker-track:hover {
+    animation-play-state: paused;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

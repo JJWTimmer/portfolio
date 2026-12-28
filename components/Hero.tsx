@@ -19,7 +19,7 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
             {profile.location} ·{" "}
             <ObfuscatedEmail
               encoded={emailEncoded}
-              className="text-sky-400 hover:text-sky-300 underline underline-offset-4 transition-colors"
+              className="py-3.5 text-sky-400 hover:text-sky-300 underline underline-offset-4 transition-colors"
             />
           </p>
           {profile.bio.map((paragraph, i) => (
