@@ -15,11 +15,11 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
           <h1 className="mt-4 text-4xl sm:text-5xl font-bold text-white tracking-tight text-balance">
             {profile.headline}
           </h1>
-          <p className="mt-4 font-mono-geist text-sm text-slate-500">
+          <p className="mt-4 font-mono-geist text-sm text-slate-400">
             {profile.location} ·{" "}
             <ObfuscatedEmail
               encoded={emailEncoded}
-              className="text-slate-500 hover:text-sky-400 no-underline transition-colors"
+              className="text-sky-400 hover:text-sky-300 underline underline-offset-4 transition-colors"
             />
           </p>
           {profile.bio.map((paragraph, i) => (

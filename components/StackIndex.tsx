@@ -22,7 +22,7 @@ export default function StackIndex() {
                   <span className={`font-mono-geist text-[11px] tracking-[0.16em] uppercase ${meta.text}`}>
                     {meta.label}
                   </span>
-                  <span className="font-mono-geist text-[11px] text-slate-600">
+                  <span className="font-mono-geist text-[11px] text-slate-400">
                     {String(group.length).padStart(2, "0")}
                   </span>
                 </div>
@@ -35,7 +35,7 @@ export default function StackIndex() {
                   >
                     <span className="font-mono-geist text-[13px] text-slate-200">{s.name}</span>
                     <span className="flex items-center gap-2.5">
-                      <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase text-slate-500">
+                      <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase text-slate-400">
                         {s.years} yrs
                       </span>
                       <LevelSegments level={s.level} bg={meta.bg} />

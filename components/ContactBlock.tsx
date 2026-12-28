@@ -3,7 +3,7 @@ import ObfuscatedEmail from "./ObfuscatedEmail"
 export default function ContactBlock({ emailEncoded }: { emailEncoded: string }) {
   return (
     <section className="container mx-auto px-6 py-20 flex flex-col gap-5">
-      <span className="font-mono-geist text-xs tracking-[0.18em] text-slate-600">
+      <span className="font-mono-geist text-xs tracking-[0.18em] text-slate-400">
         $ mail -s &quot;hello&quot;
       </span>
       <ObfuscatedEmail

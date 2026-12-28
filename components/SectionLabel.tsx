@@ -16,7 +16,7 @@ export default function SectionLabel({
       </h2>
       <span className="flex-1 min-w-[40px] h-px bg-slate-800" aria-hidden="true" />
       {meta ? (
-        <span className="font-mono-geist text-xs tracking-[0.1em] text-slate-600">{meta}</span>
+        <span className="font-mono-geist text-xs tracking-[0.1em] text-slate-400">{meta}</span>
       ) : null}
     </div>
   )

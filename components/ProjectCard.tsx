@@ -19,7 +19,7 @@ export default function ProjectCard({
   return (
     <Card className="p-6">
       <h3 className="text-xl font-bold text-white mb-1">{title}</h3>
-      <p className="text-sm text-slate-400 mb-3">
+      <p className="text-sm text-slate-300 mb-3">
         {company} · {period}
       </p>
       <p className="text-slate-300 mb-3">{description}</p>

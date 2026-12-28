@@ -15,7 +15,7 @@ export default function TerminalFrame({
           <span className="w-2.5 h-2.5 rounded-full bg-sky-400" />
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
         </div>
-        <span className="font-mono-geist text-xs tracking-wide text-slate-500">{prompt}</span>
+        <span className="font-mono-geist text-xs tracking-wide text-slate-400">{prompt}</span>
       </div>
       {children}
     </div>

@@ -98,7 +98,7 @@ export default function Portfolio() {
             href="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1F5lgbMGapUAlDsawPFXRKyjkCsq8SPttOux8bDDW3Aw&font=Default&lang=en-24hr&start_at_end=true&initial_zoom=2&height=650"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-3.5 font-mono-geist text-xs tracking-wide text-slate-600 hover:text-sky-400 no-underline transition-colors"
+            className="inline-block mt-3.5 font-mono-geist text-xs tracking-wide text-slate-400 hover:text-sky-400 no-underline transition-colors"
           >
             open in new tab ↗
           </a>
@@ -109,12 +109,12 @@ export default function Portfolio() {
           <SectionLabel index="05" title="Education &amp; certifications" accent="text-sky-400" />
           <div className="grid gap-8 md:grid-cols-2">
             <div>
-              <h3 className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-500 mb-4">Education</h3>
+              <h3 className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-400 mb-4">Education</h3>
               <div className="space-y-3">
                 {education.map((ed) => (
                   <Card key={`${ed.institution}-${ed.degree}`} className="p-4">
                     <p className="font-semibold text-white">{ed.degree}</p>
-                    <p className="font-mono-geist text-xs text-slate-400 mt-1">
+                    <p className="font-mono-geist text-xs text-slate-300 mt-1">
                       {ed.institution} · {ed.year}
                     </p>
                   </Card>
@@ -122,12 +122,12 @@ export default function Portfolio() {
               </div>
             </div>
             <div>
-              <h3 className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-500 mb-4">Certifications</h3>
+              <h3 className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-400 mb-4">Certifications</h3>
               <div className="space-y-3">
                 {certifications.map((cert) => (
                   <Card key={`${cert.issuer}-${cert.name}`} className="p-4">
                     <p className="font-semibold text-white">{cert.name}</p>
-                    <p className="font-mono-geist text-xs text-slate-400 mt-1">
+                    <p className="font-mono-geist text-xs text-slate-300 mt-1">
                       {cert.issuer} · {cert.year}
                     </p>
                   </Card>
@@ -144,7 +144,7 @@ export default function Portfolio() {
             {activities.map((act) => (
               <Card key={act.title} className="p-6">
                 <h3 className="text-xl font-bold text-white mb-2">{act.title}</h3>
-                <p className="font-mono-geist text-xs text-slate-500 mb-3">
+                <p className="font-mono-geist text-xs text-slate-300 mb-3">
                   {act.subtitle}
                 </p>
                 <p className="text-slate-300 text-pretty">

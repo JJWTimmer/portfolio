@@ -6,7 +6,7 @@ export default function Ticker({ items }: { items: string[] }) {
         {doubled.map((label, i) => (
           <span
             key={i}
-            className="font-mono-geist text-xs tracking-[0.16em] uppercase text-slate-600 px-[22px] whitespace-nowrap"
+            className="font-mono-geist text-xs tracking-[0.16em] uppercase text-slate-400 px-[22px] whitespace-nowrap"
           >
             {label}
           </span>

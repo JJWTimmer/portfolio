@@ -15,7 +15,7 @@ Tailwind CSS utility classes, dark slate palette. **Only the classes already in 
 | Purpose | Classes |
 |---|---|
 | Card / surface background | `bg-slate-700`, `bg-slate-600` (hover/nested), `bg-slate-900` / `bg-slate-950` (page/header/footer) |
-| Text | `text-white` (headings), `text-slate-100`/`text-slate-300` (body), `text-slate-400` (secondary/meta) |
+| Text | `text-white` (headings), `text-slate-100`/`text-slate-300` (body), `text-slate-400` (secondary/meta on slate-900/950), `text-slate-300` (secondary/meta on slate-700 cards; slate-400 fails WCAG AA there) |
 | Accent | Three semantic layers, never a single accent: `amber-400` (`tech`), `sky-400` (`platform`), `emerald-400` (`skill`). Each ships as `bg-`/`text-`/`border-` — `LAYERS` in the source maps layer → class trio, and `LevelSegments`/`SkillTile`/`StackIndex` take the `bg-` class as a prop. |
 | Shape | `rounded-lg` (cards), `rounded` (badges), `rounded-full` (window dots) |
 | Elevation | `shadow` (cards), `shadow-md` (fixed header). Borders carry most separation: `border-slate-800` on dark surfaces, `border-slate-900` for row rules. |
