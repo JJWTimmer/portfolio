@@ -10,7 +10,6 @@ const config: Config = {
     container: {
       center: true,
       screens: {
-        DEFAULT: "100%",
         xl: "1180px",
       },
     },
