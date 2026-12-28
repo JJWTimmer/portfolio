@@ -27,21 +27,25 @@ export default function StackIndex() {
                   </span>
                 </div>
 
-                {group.map((s) => (
-                  <div
-                    key={s.name}
-                    title={`${s.level} — ${LEVELS[s.level].definition} (${s.years} years)`}
-                    className="flex items-center justify-between gap-3.5 py-[7px] pr-2 border-b border-slate-900 hover:bg-slate-900/60 cursor-help"
-                  >
-                    <span className="font-mono-geist text-[13px] text-slate-200">{s.name}</span>
-                    <span className="flex items-center gap-2.5">
-                      <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase text-slate-400">
-                        {s.years} yrs
+                {group.map((s) => {
+                  const level = s.level === "inUse" ? "In use" : s.level
+                  return (
+                    <div
+                      key={s.name}
+                      title={`${level} — ${LEVELS[s.level].definition} (${s.years} years)`}
+                      className="flex items-center justify-between gap-3.5 py-[7px] pr-2 border-b border-slate-900 hover:bg-slate-900/60 cursor-help"
+                    >
+                      <span className="font-mono-geist text-[13px] text-slate-200">{s.name}</span>
+                      <span className="flex items-center gap-2.5">
+                        <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase text-slate-400">
+                          {s.years} yrs
+                        </span>
+                        <LevelSegments level={s.level} bg={meta.bg} />
+                        <span className="sr-only">{level}</span>
                       </span>
-                      <LevelSegments level={s.level} bg={meta.bg} />
-                    </span>
-                  </div>
-                ))}
+                    </div>
+                  )
+                })}
               </div>
             )
           })}

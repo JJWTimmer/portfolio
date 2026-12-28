@@ -13,6 +13,9 @@ const SRC =
   "?source=1F5lgbMGapUAlDsawPFXRKyjkCsq8SPttOux8bDDW3Aw" +
   "&font=Default&lang=en-24hr&start_at_end=true&initial_zoom=2&height=650"
 
+// The clicked button unmounts, so move keyboard focus to what replaced it.
+const focusFrame = (frame: HTMLIFrameElement | null) => frame?.focus()
+
 export default function TimelineArchive() {
   const [open, setOpen] = useState(false)
 
@@ -20,6 +23,7 @@ export default function TimelineArchive() {
     <TerminalFrame prompt="~/timeline $ open --archive">
       {open ? (
         <iframe
+          ref={focusFrame}
           src={SRC}
           title="Career timeline for Jasper Timmer"
           className="block w-full h-[650px] border-0 bg-white"

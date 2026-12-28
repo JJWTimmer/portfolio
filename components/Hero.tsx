@@ -6,7 +6,7 @@ import { profile } from "@/lib/data"
 
 export default function Hero({ emailEncoded }: { emailEncoded: string }) {
   return (
-    <header id="about" className="container mx-auto px-6 pt-28 pb-14">
+    <section id="about" className="container mx-auto px-6 pt-28 pb-14">
       <div className="grid gap-12 md:grid-cols-[minmax(0,1fr)_300px] items-start">
         <div>
           <span className="font-mono-geist text-xs tracking-[0.18em] text-amber-400">
@@ -51,6 +51,6 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
           </TerminalFrame>
         </div>
       </div>
-    </header>
+    </section>
   )
 }
