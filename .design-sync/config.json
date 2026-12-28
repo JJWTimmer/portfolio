@@ -13,7 +13,38 @@
     "NavHeader": {
       "cardMode": "single",
       "primaryStory": "Default"
+    },
+    "ContactBlock": {
+      "cardMode": "column"
+    },
+    "ExperienceBand": {
+      "cardMode": "column",
+      "viewport": "1280x900"
+    },
+    "Hero": {
+      "cardMode": "column",
+      "viewport": "1280x900"
+    },
+    "LevelLegend": {
+      "cardMode": "column"
+    },
+    "SectionLabel": {
+      "cardMode": "column"
+    },
+    "StackIndex": {
+      "cardMode": "column",
+      "viewport": "1280x900"
+    },
+    "Ticker": {
+      "cardMode": "column"
+    },
+    "TimelineArchive": {
+      "cardMode": "column"
     }
   },
-  "readmeHeader": ".design-sync/conventions.md"
+  "readmeHeader": ".design-sync/conventions.md",
+  "tokensPkg": "../.design-sync/tokens",
+  "dtsPropsFor": {
+    "SkillTile": "skill: { name: string; level: \"Expert\" | \"Advanced\" | \"Intermediate\" | \"inUse\"; years: number; layer: \"tech\" | \"platform\" | \"skill\"; featured?: boolean };\n  offset?: number;"
+  }
 }

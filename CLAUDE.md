@@ -46,7 +46,7 @@ Verify after touching it: `grep -r "mail@" out/` must return nothing.
 
 ## Design system sync
 
-`components/index.ts` → tsdown → `dist/` → design-sync → a Claude Design project (id in `.design-sync/config.json`). The barrel and the `main`/`module`/`types` fields in package.json exist **only** for this; nothing in the app imports them.
+`components/index.ts` → tsdown → `dist/` → design-sync → a Design System artifact on claude.ai (link in `.design-sync/artifact.json`). The barrel and the `main`/`types` fields in package.json exist **only** for this; nothing in the app imports them.
 
 `.ds-sync/` is gitignored vendored tooling carrying a **local patch** without which every preview renders blank. If it's ever refreshed from upstream, reapply from `docs/design-sync/`. See `.design-sync/NOTES.md` for the full gotcha list.
 
