@@ -47,3 +47,10 @@ next-env.d.ts
 
 # graphify
 /graphify-out/
+
+# impeccable design skill (third-party, installed per machine)
+/.claude/skills/impeccable/
+/.claude/agents/impeccable-*.md
+/.github/skills/impeccable/
+/.github/agents/impeccable-*.agent.md
+/.github/hooks/impeccable.json
