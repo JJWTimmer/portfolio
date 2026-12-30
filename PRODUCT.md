@@ -44,7 +44,7 @@ An architect who still builds. Jasper designs, codes, deploys and operates syste
 ## Evidence on Hand
 
 - Employment history, three detailed projects (Belastingdienst, DICTU, Schiphol Airport), skills with years and levels, education and certifications: `lib/data.ts`.
-- Portrait: `public/img/jasper.jpg`.
+- Portrait: `public/img/jasper.webp`.
 - Career timeline: external TimelineJS embed, linked from `components/TimelineArchive.tsx`.
 - Not in the repository: testimonials, case studies with measured results, client logos, project screenshots and a downloadable CV. Do not fabricate them.
 

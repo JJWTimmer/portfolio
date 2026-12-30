@@ -16,7 +16,10 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
             {profile.headline}
           </h1>
           <p className="mt-4 font-mono-geist text-sm text-slate-400">
-            {profile.location} ·{" "}
+            {profile.location}
+            {/* Own line on phones, so the page does not move when the email is decoded. */}
+            <span className="hidden sm:inline"> · </span>
+            <br className="sm:hidden" />
             <ObfuscatedEmail
               encoded={emailEncoded}
               className="py-3.5 text-sky-400 hover:text-sky-300 underline underline-offset-4 transition-colors"
@@ -41,7 +44,7 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
         <div className="w-full max-w-[300px] justify-self-start md:justify-self-end">
           <TerminalFrame prompt="./portrait.jpg">
             <Image
-              src="/img/jasper.jpg"
+              src="/img/jasper.webp"
               alt={profile.name}
               width={300}
               height={380}

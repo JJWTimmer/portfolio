@@ -9,8 +9,8 @@ export default function SkillTile({ skill, offset = 0 }: { skill: Skill; offset?
   const meta = LAYERS[skill.layer]
   return (
     <div
-      className="border-r border-t border-b border-slate-800 px-6 pt-8 pb-7 flex flex-col gap-3.5"
-      style={{ marginTop: offset }}
+      className="border-r border-t border-b border-slate-800 px-6 pt-8 pb-7 flex flex-col gap-3.5 -mt-px lg:mt-[var(--offset)]"
+      style={{ "--offset": `${offset}px` } as React.CSSProperties}
     >
       <div className={`font-mono-geist text-[96px] leading-[0.86] font-medium tracking-tighter ${meta.text}`}>
         {skill.years}

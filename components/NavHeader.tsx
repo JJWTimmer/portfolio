@@ -1,6 +1,5 @@
 "use client"
 
-import Link from "next/link"
 import { useState } from "react"
 
 const NAV_LINKS = [
@@ -21,15 +20,15 @@ export default function NavHeader() {
     <header className="fixed top-0 left-0 right-0 bg-slate-900/90 backdrop-blur shadow-md z-50">
       <div className="container mx-auto px-6 py-4">
         <nav className="flex justify-between items-center gap-4">
-          <Link href="#about" className="py-2 -my-2 text-lg sm:text-2xl font-bold text-white whitespace-nowrap shrink-0 hover:text-amber-400 transition-colors">
+          <a href="#about" className="py-2 -my-2 text-lg sm:text-2xl font-bold text-white whitespace-nowrap shrink-0 hover:text-amber-400 transition-colors">
             Jasper Timmer MSc
-          </Link>
+          </a>
 
           <div className="hidden lg:flex -mr-2">
             {NAV_LINKS.map((link) => (
-              <Link key={link.href} href={link.href} className="px-2 py-2.5 -my-1.5 text-slate-300 hover:text-white">
+              <a key={link.href} href={link.href} className="px-2 py-2.5 -my-1.5 text-slate-300 hover:text-white">
                 {link.label}
-              </Link>
+              </a>
             ))}
           </div>
 
@@ -53,14 +52,14 @@ export default function NavHeader() {
         {isMenuOpen && (
           <div className="lg:hidden grid sm:grid-cols-2 gap-x-2 -mx-2 mt-3 max-h-[calc(100dvh-5rem)] overflow-y-auto">
             {NAV_LINKS.map((link) => (
-              <Link
+              <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMenuOpen(false)}
                 className="px-2 py-2.5 -outline-offset-2 text-slate-300 hover:text-white"
               >
                 {link.label}
-              </Link>
+              </a>
             ))}
           </div>
         )}

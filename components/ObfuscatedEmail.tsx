@@ -12,7 +12,7 @@ import { useDecodedEmail } from "@/lib/useDecodedEmail"
 export default function ObfuscatedEmail({
   encoded,
   className = "",
-  placeholder = "email — enable JavaScript",
+  placeholder = "Enable JavaScript to see the email address",
 }: {
   encoded: string
   className?: string
@@ -21,7 +21,11 @@ export default function ObfuscatedEmail({
   const email = useDecodedEmail(encoded)
 
   if (!email) {
-    return <span className={className}>{placeholder}</span>
+    return (
+      <span className={className}>
+        &nbsp;<noscript>{placeholder}</noscript>
+      </span>
+    )
   }
 
   return (

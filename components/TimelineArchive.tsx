@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import { Play } from "lucide-react"
 import TerminalFrame from "./TerminalFrame"
 import SectionLabel from "./SectionLabel"
 
@@ -40,9 +41,10 @@ export default function TimelineArchive() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="font-mono-geist text-sm tracking-wide text-slate-900 bg-sky-400 hover:bg-sky-300 rounded px-[22px] py-3.5 whitespace-nowrap transition-colors"
+            className="inline-flex items-center gap-2.5 font-mono-geist text-sm tracking-wide text-slate-900 bg-sky-400 hover:bg-sky-300 rounded px-[22px] py-3.5 whitespace-nowrap transition-colors"
           >
-            ▸ load timeline
+            <Play className="w-3 h-3 fill-current" aria-hidden="true" />
+            load timeline
           </button>
         </div>
       )}

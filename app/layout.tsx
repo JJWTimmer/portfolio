@@ -1,17 +1,21 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 
+// Both files are subset to Latin, punctuation, arrows and symbols.
 const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
+  src: "./fonts/GeistVF.woff2",
   variable: "--font-geist-sans",
   weight: "100 900",
 });
 const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
+  src: "./fonts/GeistMonoVF.woff2",
   variable: "--font-geist-mono",
   weight: "100 900",
+  // The generated fallback is Arial, which reflows text when the mono font arrives.
+  adjustFontFallback: false,
+  fallback: ["ui-monospace", "SFMono-Regular", "Menlo", "Courier New", "monospace"],
 });
 
 export const metadata: Metadata = {
@@ -44,6 +48,11 @@ export const metadata: Metadata = {
     description:
       "Solution Architect and Tech Lead with 13+ years designing integration-heavy, cloud-native systems. Based in Zwolle, Netherlands.",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0f172a",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({

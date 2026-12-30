@@ -4,7 +4,7 @@ No provider or root wrapper is required — every component is self-contained Ta
 
 `NavHeader` uses `position: fixed`, so give it a positioned or sized wrapper (`position: relative` with explicit height) when composing outside its natural full-page context, or it renders detached from any visual anchor.
 
-`Hero`, `StackIndex`, `ExperienceBand`, `NavHeader`, `Footer` and `TimelineArchive` render the portfolio owner's own content, not props. To show other content, compose from `JobEntry`, `ProjectCard`, `SkillTile`, `Card`, `SectionLabel` and `TerminalFrame`. `Hero` also loads `/img/jasper.jpg`, which only the site serves, so its portrait is broken elsewhere.
+`Hero`, `StackIndex`, `ExperienceBand`, `NavHeader`, `Footer` and `TimelineArchive` render the portfolio owner's own content, not props. To show other content, compose from `JobEntry`, `ProjectCard`, `SkillTile`, `Card`, `SectionLabel` and `TerminalFrame`. `Hero` also loads `/img/jasper.webp`, which only the site serves, so its portrait is broken elsewhere.
 
 Email props (`emailEncoded`, `encoded`) take base64, e.g. `btoa('hello@example.com')`. A plain address throws.
 
