@@ -2,14 +2,14 @@ import Image from "next/image"
 import ObfuscatedEmail from "./ObfuscatedEmail"
 import SocialLinks from "./SocialLinks"
 import TerminalFrame from "./TerminalFrame"
-import { profile } from "@/lib/data"
+import { LAYERS, profile } from "@/lib/data"
 
 export default function Hero({ emailEncoded }: { emailEncoded: string }) {
   return (
     <section id="about" className="container mx-auto px-6 pt-28 pb-14">
       <div className="grid gap-12 md:grid-cols-[minmax(0,1fr)_300px] items-start">
         <div>
-          <span className="font-mono-geist text-xs tracking-[0.18em] text-amber-400">
+          <span className={`font-mono-geist text-xs tracking-[0.18em] ${LAYERS.tech.text}`}>
             {profile.role}
           </span>
           <h1 className="mt-4 text-[min(2.25rem,11.25vw)] leading-[1.11] sm:text-5xl font-bold text-white tracking-tight text-balance">

@@ -11,7 +11,7 @@ import StackIndex from "@/components/StackIndex"
 import TerminalFrame from "@/components/TerminalFrame"
 import Ticker from "@/components/Ticker"
 import TimelineArchive from "@/components/TimelineArchive"
-import { skills, projects, education, certifications, activities, EMAIL_ENCODED } from "@/lib/data"
+import { skills, projects, education, certifications, activities, EMAIL_ENCODED, LAYERS } from "@/lib/data"
 
 export default function Portfolio() {
   const featured = skills.filter((s) => s.featured)
@@ -43,7 +43,7 @@ export default function Portfolio() {
         <div className="blueprint-grid">
           {/* Skills */}
           <section id="skills" className="container mx-auto px-6 pt-20 pb-14">
-            <SectionLabel index="01" title="Skills" accent="text-amber-400" />
+            <SectionLabel index="01" title="Skills" accent={LAYERS.tech.text} />
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-l border-slate-800">
               {featured.map((skill, i) => (
                 <SkillTile key={skill.name} skill={skill} offset={i * 40} />
@@ -54,15 +54,14 @@ export default function Portfolio() {
           {/* Projects */}
           <section id="projects" className="relative overflow-hidden bg-slate-950 border-y border-slate-800 py-20">
             <div
-              className="pointer-events-none select-none absolute left-1/2 top-8 -translate-x-1/2 w-[1600px] text-center font-mono-geist text-[168px] font-bold leading-none tracking-tighter"
-              style={{ color: "transparent", WebkitTextStroke: "1px #1e293b" }}
+              className="pointer-events-none select-none absolute left-1/2 top-8 -translate-x-1/2 w-[1600px] text-center font-mono-geist text-[168px] font-bold leading-none tracking-tighter text-transparent [-webkit-text-stroke:1px_theme(colors.slate.800)]"
               aria-hidden="true"
             >
               {watermarkText}
             </div>
 
             <div className="relative container mx-auto px-6 max-w-5xl">
-              <SectionLabel index="02" title="Projects" accent="text-sky-400" />
+              <SectionLabel index="02" title="Projects" accent={LAYERS.platform.text} />
               <TerminalFrame prompt={`~/projects/${promptSlug} — 02 / featured`}>
                 <div className="p-1">
                   <ProjectCard
@@ -94,7 +93,7 @@ export default function Portfolio() {
 
           {/* Experience */}
           <section id="experience" className="container mx-auto px-6 pt-20 pb-10">
-            <SectionLabel index="03" title="Experience" accent="text-emerald-400" />
+            <SectionLabel index="03" title="Experience" accent={LAYERS.skill.text} />
             <ExperienceBand />
           </section>
 
@@ -113,7 +112,7 @@ export default function Portfolio() {
 
           {/* Education & certifications */}
           <section id="education" className="container mx-auto px-6 pt-20 pb-10">
-            <SectionLabel index="05" title="Education &amp; certifications" accent="text-sky-400" />
+            <SectionLabel index="05" title="Education &amp; certifications" accent={LAYERS.platform.text} />
             <div className="grid gap-8 md:grid-cols-2">
               <div>
                 <h3 className="font-mono-geist text-sm tracking-[0.16em] uppercase text-slate-400 mb-4">Education</h3>
@@ -146,7 +145,7 @@ export default function Portfolio() {
 
           {/* Interests */}
           <section id="interests" className="container mx-auto px-6 pt-10 pb-10">
-            <SectionLabel index="06" title="Activities" accent="text-amber-400" />
+            <SectionLabel index="06" title="Activities" accent={LAYERS.tech.text} />
             <div className="grid gap-8 md:grid-cols-2">
               {activities.map((act) => (
                 <Card key={act.title} className="p-6">

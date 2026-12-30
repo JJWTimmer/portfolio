@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { Play } from "lucide-react"
+import { LAYERS } from "@/lib/data"
 import TerminalFrame from "./TerminalFrame"
 import SectionLabel from "./SectionLabel"
 
@@ -39,7 +40,7 @@ export default function TimelineArchive() {
       ) : (
         <div className="flex flex-wrap items-center justify-between gap-6 px-7 pt-8 pb-9">
           <div className="max-w-[620px] flex flex-col gap-2.5">
-            <SectionLabel index="04" title="Timeline" accent="text-sky-400" />
+            <SectionLabel index="04" title="Timeline" accent={LAYERS.platform.text} />
             <p className="font-mono-geist text-base leading-relaxed text-slate-400 text-pretty -mt-6">
               The long version — every project, role and milestone on an interactive timeline.
               Loads in place, hosted externally on TimelineJS.
