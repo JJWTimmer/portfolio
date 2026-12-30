@@ -42,7 +42,7 @@ Tailwind CSS, dark slate theme (slate-900/950). Skills carry a semantic `layer` 
 
 The contact address ships base64-encoded (`EMAIL_ENCODED` in `lib/data.ts`) and is decoded client-side by `lib/useDecodedEmail.ts`. **Never render it during SSR** — `app/page.tsx` prerenders at build time, so decoding there would bake the plaintext into `out/index.html` and defeat the point. `useSyncExternalStore` is used rather than `useEffect`+`setState` because Next 16's React Compiler lint rules flag the latter.
 
-Verify after touching it: `grep -r "mail@" out/` must return nothing.
+Verify after touching it: `grep -rF "@jaspertimmer.nl" out/` must return nothing.
 
 ## Design system sync
 
