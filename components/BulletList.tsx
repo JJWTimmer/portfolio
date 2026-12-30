@@ -5,7 +5,7 @@ export default function BulletList({ items, accent = "bg-slate-400" }: { items: 
     <ul role="list" className="space-y-1 max-w-[75ch] leading-snug text-slate-300 text-pretty">
       {items.map((item) => (
         <li key={item} className="flex gap-3">
-          <span className={`mt-[10px] h-[3px] w-3 shrink-0 ${accent}`} aria-hidden="true" />
+          <span className={`mt-[10px] h-[3px] w-3 shrink-0 forced-colors:bg-[CanvasText] ${accent}`} aria-hidden="true" />
           <span>{item}</span>
         </li>
       ))}

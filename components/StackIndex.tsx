@@ -35,7 +35,7 @@ export default function StackIndex() {
                       title={`${level} — ${LEVELS[s.level].definition} (${s.years} ${s.years === 1 ? "year" : "years"})`}
                       className="flex items-center justify-between gap-3.5 py-[7px] pr-2 border-b border-slate-900 hover:bg-slate-900/60 cursor-help"
                     >
-                      <span className="font-mono-geist text-sm text-slate-200">{s.name}</span>
+                      <span className="font-mono-geist text-sm text-slate-200 [overflow-wrap:anywhere]">{s.name}</span>
                       <span className="flex items-center gap-2.5">
                         <span className="font-mono-geist text-xs tracking-[0.06em] uppercase whitespace-nowrap text-slate-400">
                           {s.years} {s.years === 1 ? "yr" : "yrs"}

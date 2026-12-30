@@ -27,6 +27,11 @@ body {
   }
 }
 
+/* Long words must not push the page sideways at large font sizes. */
+h1, h2, h3 {
+  overflow-wrap: anywhere;
+}
+
 section[id] {
   scroll-margin-top: 80px;
 }

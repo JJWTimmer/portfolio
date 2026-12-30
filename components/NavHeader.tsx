@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useRef, useState } from "react"
 
 const NAV_LINKS = [
   { href: "#about", label: "About" },
@@ -15,16 +15,23 @@ const NAV_LINKS = [
 
 export default function NavHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const menuButton = useRef<HTMLButtonElement>(null)
+
+  function closeOnEscape(event: React.KeyboardEvent) {
+    if (event.key !== "Escape" || !isMenuOpen) return
+    setIsMenuOpen(false)
+    menuButton.current?.focus()
+  }
 
   return (
-    <header className="fixed top-0 left-0 right-0 bg-slate-900/90 backdrop-blur shadow-md z-50">
+    <header onKeyDown={closeOnEscape} className="fixed top-0 left-0 right-0 bg-slate-900/90 backdrop-blur shadow-md z-50">
       <div className="container mx-auto px-6 py-4">
         <nav className="flex justify-between items-center gap-4">
-          <a href="#about" className="py-2 -my-2 text-lg sm:text-2xl font-bold text-white whitespace-nowrap shrink-0 hover:text-amber-400 transition-colors">
+          <a href="#about" className="py-2 -my-2 text-lg sm:text-2xl font-bold text-white lg:whitespace-nowrap lg:shrink-0 hover:text-amber-400 transition-colors">
             Jasper Timmer MSc
           </a>
 
-          <div className="hidden lg:flex -mr-2">
+          <div className="hidden lg:flex flex-wrap justify-end -mr-2">
             {NAV_LINKS.map((link) => (
               <a key={link.href} href={link.href} className="px-2 py-2.5 -my-1.5 text-slate-300 hover:text-white">
                 {link.label}
@@ -33,6 +40,7 @@ export default function NavHeader() {
           </div>
 
           <button
+            ref={menuButton}
             type="button"
             onClick={() => setIsMenuOpen((open) => !open)}
             className="lg:hidden p-2.5 -m-2.5 text-slate-300 hover:text-white"

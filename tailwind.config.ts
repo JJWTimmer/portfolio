@@ -8,10 +8,12 @@ const config: Config = {
     "./lib/**/*.ts",
   ],
   theme: {
+    // Tailwind's default widths in rem, so layouts also adapt to a larger browser font size.
+    screens: { sm: "40rem", md: "48rem", lg: "64rem", xl: "80rem", "2xl": "96rem" },
     container: {
       center: true,
       screens: {
-        xl: "1180px",
+        xl: "73.75rem",
       },
     },
     extend: {},

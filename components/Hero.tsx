@@ -12,7 +12,7 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
           <span className="font-mono-geist text-xs tracking-[0.18em] text-amber-400">
             {profile.role}
           </span>
-          <h1 className="mt-4 text-4xl sm:text-5xl font-bold text-white tracking-tight text-balance">
+          <h1 className="mt-4 text-[min(2.25rem,11.25vw)] leading-[1.11] sm:text-5xl font-bold text-white tracking-tight text-balance">
             {profile.headline}
           </h1>
           <p className="mt-4 font-mono-geist text-sm text-slate-400">
