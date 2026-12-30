@@ -14,13 +14,14 @@ export default function SkillTile({ skill, offset = 0 }: { skill: Skill; offset?
     >
       <div className={`font-mono-geist text-[96px] leading-[0.86] font-medium tracking-tighter ${meta.text}`}>
         {skill.years}
+        <span className="ml-3 text-sm font-normal tracking-normal text-slate-400">years</span>
       </div>
       <div className="text-2xl font-bold text-white tracking-tight">{skill.name}</div>
       <LevelSegments level={skill.level} bg={meta.bg} size="lg" />
-      <div className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-200">
+      <div className="font-mono-geist text-xs tracking-[0.16em] uppercase text-slate-200">
         {skill.level}
       </div>
-      <div className="font-mono-geist text-[11px] leading-relaxed text-slate-400 text-pretty max-w-[30ch]">
+      <div className="font-mono-geist text-xs leading-relaxed text-slate-400 text-pretty max-w-[30ch]">
         {LEVELS[skill.level].definition}
       </div>
     </div>

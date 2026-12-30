@@ -1,11 +1,7 @@
-import { employers } from "@/lib/data"
+import { employers, LAYERS } from "@/lib/data"
 import JobEntry from "./JobEntry"
 
-const ACCENTS = [
-  { text: "text-emerald-400", border: "border-emerald-400" },
-  { text: "text-amber-400", border: "border-amber-400" },
-  { text: "text-sky-400", border: "border-sky-400" },
-]
+const ACCENTS = [LAYERS.skill, LAYERS.tech, LAYERS.platform]
 
 function startYear(period: string) {
   const m = period.match(/\b(19|20)\d{2}\b/)
@@ -36,6 +32,8 @@ export default function ExperienceBand() {
               period={job.period}
               location={job.location}
               bullets={job.bullets}
+              stack={job.stack}
+              accent={accent.bg}
             />
           </div>
         )

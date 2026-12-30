@@ -22,7 +22,7 @@ An architect who still builds. Jasper designs, codes, deploys and operates syste
 
 ## Operating Context
 
-- Single page with hash navigation: About, Skills, Experience, Projects, Timeline, Education, Activities.
+- Single page with hash navigation: About, Skills, Projects, Experience, Timeline, Education, Activities, Contact.
 - Page content is in English. Jasper is based in Zwolle, Netherlands.
 - Contact routes: email, LinkedIn, GitHub, GitLab, Bitbucket.
 - Rybbit analytics (self-hosted) runs on every page.

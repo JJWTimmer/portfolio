@@ -1,5 +1,6 @@
 export { default as Badge } from "./Badge"
 export { default as BitbucketIcon } from "./BitbucketIcon"
+export { default as BulletList } from "./BulletList"
 export { default as Card } from "./Card"
 export { default as ContactBlock } from "./ContactBlock"
 export { default as ExperienceBand } from "./ExperienceBand"

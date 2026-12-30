@@ -19,10 +19,10 @@ export default function StackIndex() {
             return (
               <div key={layer} className="flex flex-col">
                 <div className={`flex items-center gap-2.5 pb-2.5 mb-2 border-b-2 ${meta.border}`}>
-                  <span className={`font-mono-geist text-[11px] tracking-[0.16em] uppercase ${meta.text}`}>
+                  <span className={`font-mono-geist text-xs tracking-[0.16em] uppercase ${meta.text}`}>
                     {meta.label}
                   </span>
-                  <span className="font-mono-geist text-[11px] text-slate-400">
+                  <span className="font-mono-geist text-xs text-slate-400">
                     {String(group.length).padStart(2, "0")}
                   </span>
                 </div>
@@ -32,13 +32,13 @@ export default function StackIndex() {
                   return (
                     <div
                       key={s.name}
-                      title={`${level} — ${LEVELS[s.level].definition} (${s.years} years)`}
+                      title={`${level} — ${LEVELS[s.level].definition} (${s.years} ${s.years === 1 ? "year" : "years"})`}
                       className="flex items-center justify-between gap-3.5 py-[7px] pr-2 border-b border-slate-900 hover:bg-slate-900/60 cursor-help"
                     >
-                      <span className="font-mono-geist text-[13px] text-slate-200">{s.name}</span>
+                      <span className="font-mono-geist text-sm text-slate-200">{s.name}</span>
                       <span className="flex items-center gap-2.5">
-                        <span className="font-mono-geist text-[10px] tracking-[0.1em] uppercase whitespace-nowrap text-slate-400">
-                          {s.years} yrs
+                        <span className="font-mono-geist text-xs tracking-[0.06em] uppercase whitespace-nowrap text-slate-400">
+                          {s.years} {s.years === 1 ? "yr" : "yrs"}
                         </span>
                         <LevelSegments level={s.level} bg={meta.bg} />
                         <span className="sr-only">{level}</span>

@@ -37,7 +37,7 @@ export default function Portfolio() {
         <div className="blueprint-grid">
           {/* Skills */}
           <section id="skills" className="container mx-auto px-6 pt-20 pb-14">
-            <SectionLabel index="01" title="Skills" accent="text-amber-400" meta="years in anger" />
+            <SectionLabel index="01" title="Skills" accent="text-amber-400" />
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-l border-slate-800">
               {featured.map((skill, i) => (
                 <SkillTile key={skill.name} skill={skill} offset={i * 40} />
@@ -101,7 +101,7 @@ export default function Portfolio() {
               rel="noopener noreferrer"
               className="inline-block py-3.5 -mb-3.5 font-mono-geist text-xs tracking-wide text-slate-400 hover:text-sky-400 no-underline transition-colors"
             >
-              open in new tab ↗
+              open timeline in new tab ↗
             </a>
           </section>
 
@@ -110,7 +110,7 @@ export default function Portfolio() {
             <SectionLabel index="05" title="Education &amp; certifications" accent="text-sky-400" />
             <div className="grid gap-8 md:grid-cols-2">
               <div>
-                <h3 className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-400 mb-4">Education</h3>
+                <h3 className="font-mono-geist text-sm tracking-[0.16em] uppercase text-slate-400 mb-4">Education</h3>
                 <div className="space-y-3">
                   {education.map((ed) => (
                     <Card key={`${ed.institution}-${ed.degree}`} className="p-4">
@@ -123,7 +123,7 @@ export default function Portfolio() {
                 </div>
               </div>
               <div>
-                <h3 className="font-mono-geist text-[11px] tracking-[0.16em] uppercase text-slate-400 mb-4">Certifications</h3>
+                <h3 className="font-mono-geist text-sm tracking-[0.16em] uppercase text-slate-400 mb-4">Certifications</h3>
                 <div className="space-y-3">
                   {certifications.map((cert) => (
                     <Card key={`${cert.issuer}-${cert.name}`} className="p-4">

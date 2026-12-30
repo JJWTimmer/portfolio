@@ -6,11 +6,12 @@ import { useState } from "react"
 const NAV_LINKS = [
   { href: "#about", label: "About" },
   { href: "#skills", label: "Skills" },
-  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
+  { href: "#experience", label: "Experience" },
   { href: "#resume", label: "Timeline" },
   { href: "#education", label: "Education" },
   { href: "#interests", label: "Activities" },
+  { href: "#contact", label: "Contact" },
 ]
 
 export default function NavHeader() {

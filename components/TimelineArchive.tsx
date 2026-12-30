@@ -31,8 +31,8 @@ export default function TimelineArchive() {
       ) : (
         <div className="flex flex-wrap items-center justify-between gap-6 px-7 pt-8 pb-9">
           <div className="max-w-[620px] flex flex-col gap-2.5">
-            <SectionLabel index="04" title="Archive" accent="text-sky-400" />
-            <p className="font-mono-geist text-[15px] leading-relaxed text-slate-400 text-pretty -mt-6">
+            <SectionLabel index="04" title="Timeline" accent="text-sky-400" />
+            <p className="font-mono-geist text-base leading-relaxed text-slate-400 text-pretty -mt-6">
               The long version — every project, role and milestone on an interactive timeline.
               Loads in place, hosted externally on TimelineJS.
             </p>
@@ -40,7 +40,7 @@ export default function TimelineArchive() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="font-mono-geist text-[13px] tracking-wide text-slate-900 bg-sky-400 hover:bg-sky-300 rounded px-[22px] py-3.5 whitespace-nowrap transition-colors"
+            className="font-mono-geist text-sm tracking-wide text-slate-900 bg-sky-400 hover:bg-sky-300 rounded px-[22px] py-3.5 whitespace-nowrap transition-colors"
           >
             ▸ load timeline
           </button>

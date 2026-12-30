@@ -20,7 +20,7 @@ export default function LevelLegend() {
               />
             ))}
           </span>
-          <span className="font-mono-geist text-[11px] leading-relaxed text-slate-400 text-pretty">
+          <span className="font-mono-geist text-xs leading-relaxed text-slate-400 text-pretty">
             <span className="text-slate-200 tracking-[0.12em] uppercase">{e.label}</span>
             <br />
             {e.definition}

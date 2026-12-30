@@ -1,3 +1,5 @@
+import Badge from "@/components/Badge"
+import BulletList from "@/components/BulletList"
 import Card from "@/components/Card"
 
 export default function JobEntry({
@@ -6,12 +8,16 @@ export default function JobEntry({
   period,
   location,
   bullets,
+  stack = [],
+  accent,
 }: {
   role: string
   company: string
   period: string
   location: string
   bullets: string[]
+  stack?: string[]
+  accent?: string
 }) {
   return (
     <Card className="p-6">
@@ -26,11 +32,14 @@ export default function JobEntry({
           {location}
         </p>
       </div>
-      <ul className="list-disc list-inside space-y-1 text-slate-300 text-sm">
-        {bullets.map((b, i) => (
-          <li key={i}>{b}</li>
-        ))}
-      </ul>
+      <BulletList items={bullets} accent={accent} />
+      {stack.length > 0 ? (
+        <div className="flex flex-wrap gap-2 mt-4">
+          {stack.map((s) => (
+            <Badge key={s}>{s}</Badge>
+          ))}
+        </div>
+      ) : null}
     </Card>
   )
 }
