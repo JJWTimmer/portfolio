@@ -167,6 +167,7 @@ export const employers: Employer[] = [
 
 export type Project = {
     title: string
+    client: string
     company: string
     period: string
     description: string
@@ -177,6 +178,7 @@ export type Project = {
 export const projects: Project[] = [
     {
         title: "DevOps Engineer — Belastingdienst",
+        client: "Belastingdienst",
         company: "Dojoo.io",
         period: "April 2025 – Present",
         description:
@@ -191,6 +193,7 @@ export const projects: Project[] = [
     },
     {
         title: "Tech Lead / Solution Architect IAM — DICTU",
+        client: "DICTU",
         company: "Dojoo.io",
         period: "June 2022 – May 2025",
         description:
@@ -204,6 +207,7 @@ export const projects: Project[] = [
     },
     {
         title: "Backend Java Developer — Schiphol Airport",
+        client: "Schiphol Airport",
         company: "Opinity B.V.",
         period: "August 2019 – February 2021",
         description:

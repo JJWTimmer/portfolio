@@ -18,7 +18,7 @@ No test suite exists.
 
 Next.js 16 App Router, configured as a **static export** (`output: 'export'` in next.config.mjs). No server runtime — no API routes, no Server Components with data fetching, no ISR. Output goes to `out/`.
 
-Single route. `app/page.tsx` is a Server Component that composes the page from `components/`; only leaves are client components (`NavHeader`, `ObfuscatedEmail`, `SocialLinks`, `Ticker`, `TimelineArchive`). Hash-based section navigation (`#about`, `#skills`, …) with a fixed header.
+Single route. `app/page.tsx` is a Server Component that composes the page from `components/`; only leaves are client components (`NavHeader`, `ObfuscatedEmail`, `SocialLinks`, `TimelineArchive`). Hash-based section navigation (`#about`, `#skills`, …) with a fixed header.
 
 All content lives in `lib/data.ts` as typed arrays — skills, employers, projects, education, certifications. No CMS, no data fetching, no runtime env vars.
 
@@ -30,7 +30,7 @@ All content lives in `lib/data.ts` as typed arrays — skills, employers, projec
 | `app/page.tsx` | Page composition (Server Component) |
 | `components/` | One component per file, re-exported from `components/index.ts` |
 | `app/layout.tsx` | Metadata, OG tags, Geist font loading |
-| `app/globals.css` | Tailwind directives, `scroll-margin-top`, blueprint grid, ticker keyframes |
+| `app/globals.css` | Tailwind directives, `scroll-margin-top`, blueprint grid |
 
 ## Styling
 

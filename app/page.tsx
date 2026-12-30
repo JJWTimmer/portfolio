@@ -1,4 +1,5 @@
 import Card from "@/components/Card"
+import ClientLine from "@/components/ClientLine"
 import ContactBlock from "@/components/ContactBlock"
 import ExperienceBand from "@/components/ExperienceBand"
 import Footer from "@/components/Footer"
@@ -9,19 +10,13 @@ import SectionLabel from "@/components/SectionLabel"
 import SkillTile from "@/components/SkillTile"
 import StackIndex from "@/components/StackIndex"
 import TerminalFrame from "@/components/TerminalFrame"
-import Ticker from "@/components/Ticker"
 import TimelineArchive from "@/components/TimelineArchive"
 import { skills, projects, education, certifications, activities, EMAIL_ENCODED, LAYERS } from "@/lib/data"
 
 export default function Portfolio() {
   const featured = skills.filter((s) => s.featured)
   const [lead, ...rest] = projects
-  const watermarkText = lead.title.includes("—")
-    ? lead.title.split("—")[1].trim().toUpperCase()
-    : lead.company.toUpperCase()
-  const promptSlug = (lead.title.includes("—") ? lead.title.split("—")[1].trim() : lead.company)
-    .toLowerCase()
-    .replace(/\s+/g, "-")
+  const promptSlug = lead.client.toLowerCase().replace(/\s+/g, "-")
 
   return (
     <div className="min-h-screen bg-slate-900">
@@ -36,7 +31,7 @@ export default function Portfolio() {
       <main id="content">
         <Hero emailEncoded={EMAIL_ENCODED} />
 
-        <Ticker items={skills.map((s) => s.name)} />
+        <ClientLine projects={projects} />
 
         <StackIndex />
 
@@ -57,7 +52,7 @@ export default function Portfolio() {
               className="pointer-events-none select-none absolute left-1/2 top-8 -translate-x-1/2 w-[1600px] text-center font-mono-geist text-[168px] font-bold leading-none tracking-tighter text-transparent [-webkit-text-stroke:1px_theme(colors.slate.800)]"
               aria-hidden="true"
             >
-              {watermarkText}
+              {lead.client.toUpperCase()}
             </div>
 
             <div className="relative container mx-auto px-6 max-w-5xl">

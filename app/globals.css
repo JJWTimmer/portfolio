@@ -43,23 +43,3 @@ section[id] {
     linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
   background-size: 64px 64px;
 }
-
-@keyframes ticker-scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-
-.ticker-track {
-  animation: ticker-scroll 42s linear infinite;
-}
-
-/* Touch screens keep :hover after a tap, which would leave the ticker stuck. */
-@media (hover: hover) {
-  .ticker-track:hover {
-    animation-play-state: paused;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ticker-track { animation: none; }
-}
