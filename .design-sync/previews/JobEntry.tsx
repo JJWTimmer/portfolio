@@ -3,8 +3,8 @@ import { JobEntry } from 'portfolio-jasper'
 export function CurrentRole() {
   return (
     <JobEntry
-      role="Senior Software Engineer"
-      company="Dojoo.io (Nederland Eet Groep B.V.)"
+      role="Senior Software Engineer, Dojoo.io"
+      company="Nederland Eet Groep B.V."
       period="March 2022 – Present"
       location="Zwolle"
       bullets={[
@@ -19,8 +19,8 @@ export function CurrentRole() {
 export function StackHeavyRole() {
   return (
     <JobEntry
-      role="Senior Java Backend Developer"
-      company="Homie / Nederland Eet Groep B.V."
+      role="Senior Java Backend Developer, Homie"
+      company="Nederland Eet Groep B.V."
       period="October 2021 – Present"
       location="Zwolle"
       bullets={[

@@ -14,7 +14,7 @@
 - **`.design-sync/tokens/scale.css` feeds the Colors, Spacing, Radius and Shadows pages.** It is a hand-kept copy of the Tailwind values the site uses; add to it when the site starts using a new one. Half steps such as `--spacing-1\.5` ship but are not listed on those pages.
 - **Only Tailwind classes the site uses exist in the bundle.** A preview that uses another one (the old `BitbucketIcon` "Large" used `w-12`) renders without it and still passes validate.
 - **Wide components need `viewport: "1280x900"`** (`ExperienceBand`, `Hero`, `StackIndex`), or their cards show the mobile layout. The local `.review.html` ignores it and shows them at about 600px; the artifact scales them.
-- **`Hero`'s preview swaps in a placeholder portrait**, because `/img/jasper.jpg` is hardcoded and only the site serves it.
+- **`Hero`'s preview swaps in a placeholder portrait**, because `/img/jasper.webp` is hardcoded and only the site serves it.
 - **`SkillTile` has a hand-written `dtsPropsFor`**, because the generated types name `Skill` without defining it. Update it when `Skill` changes in `lib/data.ts`.
 - **Sync target is a Design System artifact on claude.ai** (`.design-sync/artifact.json`), since claude.ai/design closed. `projectId` in the config is the old project.
 

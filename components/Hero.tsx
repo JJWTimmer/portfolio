@@ -2,24 +2,27 @@ import Image from "next/image"
 import ObfuscatedEmail from "./ObfuscatedEmail"
 import SocialLinks from "./SocialLinks"
 import TerminalFrame from "./TerminalFrame"
-import { profile } from "@/lib/data"
+import { LAYERS, profile } from "@/lib/data"
 
 export default function Hero({ emailEncoded }: { emailEncoded: string }) {
   return (
-    <header id="about" className="container mx-auto px-6 pt-28 pb-14">
+    <section id="about" className="container mx-auto px-6 pt-28 pb-14">
       <div className="grid gap-12 md:grid-cols-[minmax(0,1fr)_300px] items-start">
         <div>
-          <span className="font-mono-geist text-xs tracking-[0.18em] text-amber-400">
+          <span className={`font-mono-geist text-xs tracking-[0.18em] ${LAYERS.tech.text}`}>
             {profile.role}
           </span>
-          <h1 className="mt-4 text-4xl sm:text-5xl font-bold text-white tracking-tight text-balance">
+          <h1 className="mt-4 text-[min(2.25rem,11.25vw)] leading-[1.11] sm:text-5xl font-bold text-white tracking-tight text-balance">
             {profile.headline}
           </h1>
-          <p className="mt-4 font-mono-geist text-sm text-slate-500">
-            {profile.location} ·{" "}
+          <p className="mt-4 font-mono-geist text-sm text-slate-400">
+            {profile.location}
+            {/* Own line on phones, so the page does not move when the email is decoded. */}
+            <span className="hidden sm:inline"> · </span>
+            <br className="sm:hidden" />
             <ObfuscatedEmail
               encoded={emailEncoded}
-              className="text-slate-500 hover:text-sky-400 no-underline transition-colors"
+              className="py-3.5 text-sky-400 hover:text-sky-300 underline underline-offset-4 transition-colors"
             />
           </p>
           {profile.bio.map((paragraph, i) => (
@@ -41,7 +44,7 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
         <div className="w-full max-w-[300px] justify-self-start md:justify-self-end">
           <TerminalFrame prompt="./portrait.jpg">
             <Image
-              src="/img/jasper.jpg"
+              src="/img/jasper.webp"
               alt={profile.name}
               width={300}
               height={380}
@@ -51,6 +54,6 @@ export default function Hero({ emailEncoded }: { emailEncoded: string }) {
           </TerminalFrame>
         </div>
       </div>
-    </header>
+    </section>
   )
 }

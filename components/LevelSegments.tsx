@@ -15,7 +15,7 @@ export default function LevelSegments({
   return (
     <span className={`flex ${size === "lg" ? "gap-1.5" : "gap-[3px]"}`}>
       {[0, 1, 2].map((i) => (
-        <span key={i} className={`${dims} ${i < filled ? bg : "bg-slate-800"}`} />
+        <span key={i} className={`${dims} forced-colors:border forced-colors:border-[CanvasText] ${i < filled ? `${bg} forced-colors:bg-[CanvasText]` : "bg-slate-800"}`} />
       ))}
     </span>
   )

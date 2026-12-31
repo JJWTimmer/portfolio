@@ -42,14 +42,14 @@ export const skills: Skill[] = [
     {name: "Spring Boot", level: "Expert", years: 8, layer: "tech"},
     {name: "Git", level: "Expert", years: 12, layer: "tech"},
     {name: "Python", level: "Advanced", years: 8, layer: "tech"},
-    {name: "Javascript/Typescript && NodeJS", level: "Advanced", years: 5, layer: "tech"},
+    {name: "JavaScript/TypeScript && Node.js", level: "Advanced", years: 5, layer: "tech"},
     {name: "PostgreSQL && PostGIS", level: "Advanced", years: 10, layer: "tech"},
     {name: "MongoDB", level: "Advanced", years: 5, layer: "tech"},
     {name: "Camunda", level: "Advanced", years: 5, layer: "tech"},
     {name: "Scala && sbt", level: "Intermediate", years: 3, layer: "tech"},
 
     {name: "Linux", level: "Expert", years: 13, layer: "platform"},
-    {name: "Gitlab CI || Github Actions", level: "Expert", years: 10, layer: "platform"},
+    {name: "GitLab CI || GitHub Actions", level: "Expert", years: 10, layer: "platform"},
     {name: "AWS", level: "Advanced", years: 7, layer: "platform"},
     {name: "Cloudflare", level: "Advanced", years: 5, layer: "platform"},
     {name: "Kubernetes && OpenShift", level: "Advanced", years: 6, layer: "platform", featured: true},
@@ -66,10 +66,10 @@ export const skills: Skill[] = [
     {name: "REST", level: "Expert", years: 13, layer: "skill"},
     {name: "SQL", level: "Expert", years: 13, layer: "skill"},
     {name: "NoSQL", level: "Advanced", years: 12, layer: "skill"},
-    {name: "AI assistants && LLM/Agents/RAG/AGI", level: "Advanced", years: 1, layer: "skill"},
-    {name: "BPMN", level: "Intermediate", years: 12, layer: "skill"},
-    {name: "GraphQL", level: "inUse", years: 12, layer: "skill"},
+    {name: "AI assistants && LLM/Agents/RAG", level: "Advanced", years: 1, layer: "skill"},
+    {name: "BPMN", level: "Intermediate", years: 1, layer: "skill"},
     {name: "Lowcode/Nocode", level: "inUse", years: 2, layer: "skill"},
+    {name: "GraphQL", level: "inUse", years: 1, layer: "skill"},
 ]
 
 export type Employer = {
@@ -78,12 +78,13 @@ export type Employer = {
     period: string
     location: string
     bullets: string[]
+    stack?: string[]
 }
 
 export const employers: Employer[] = [
     {
-        role: "Senior Software Engineer",
-        company: "Dojoo.io (Nederland Eet Groep B.V.)",
+        role: "Senior Software Engineer, Dojoo.io",
+        company: "Nederland Eet Groep B.V.",
         period: "March 2022 – Present",
         location: "Zwolle",
         bullets: [
@@ -93,16 +94,16 @@ export const employers: Employer[] = [
         ],
     },
     {
-        role: "Senior Java Backend Developer",
-        company: "Homie / Nederland Eet Groep B.V.",
+        role: "Senior Java Backend Developer, Homie",
+        company: "Nederland Eet Groep B.V.",
         period: "October 2021 – Present",
         location: "Zwolle",
         bullets: [
             "Owned the architectural roadmap for a live food-ordering platform: Java 8 → 17, Spring Boot 2 → 3, zero downtime.",
             "Designed and delivered new product features end-to-end: push notifications, Mollie payment integration, customer loyalty system.",
             "Made infra and stack decisions under real business constraints — kept the platform running through multiple environment migrations.",
-            "Stack: Java 17, Spring Boot 3, PostgreSQL/PostGIS, GitLab CI, Docker, AWS, Ubuntu.",
         ],
+        stack: ["Java 17", "Spring Boot 3", "PostgreSQL/PostGIS", "GitLab CI", "Docker", "AWS", "Ubuntu"],
     },
     {
         role: "Senior Software Developer",
@@ -112,7 +113,7 @@ export const employers: Employer[] = [
         bullets: [
             "Served as Scrum Master across multiple client projects, unblocking teams and coaching clients on Agile ways of working.",
             "Designed and built a production Kubernetes cluster on DigitalOcean including CI/CD pipeline for a client.",
-            "Implemented SRE practices with Squadcast and FreshService, improving incident response.",
+            "Implemented SRE practices with Squadcast and Freshservice, improving incident response.",
         ],
     },
     {
@@ -124,8 +125,8 @@ export const employers: Employer[] = [
             "Joined an early-stage B2B chemical industry e-commerce startup and introduced Agile/Scrum company-wide.",
             "Participated in Holacracy governance as Rep Link.",
             "Contributed to migrating the platform from on-premise to AWS using containerisation and infrastructure-as-code.",
-            "Stack: JavaEE, PostgreSQL, AWS, Terraform, Packer.",
         ],
+        stack: ["Java EE", "PostgreSQL", "AWS", "Terraform", "Packer"],
     },
     {
         role: "Software Engineer",
@@ -136,8 +137,8 @@ export const employers: Employer[] = [
             "Designed and built the integration API between two incompatible technology worlds — JVM/Scala data platform and .NET reporting layer — enabling a key enterprise client integration.",
             "Architected and executed a full infra migration from Rackspace to VMware on-premise using Ansible, significantly reducing hosting costs.",
             "Acted as technical bridge between business stakeholders and engineering teams across two continents.",
-            "Stack: Java/Scala, REST, Ubuntu, Ansible.",
         ],
+        stack: ["Java/Scala", "REST", "Ubuntu", "Ansible"],
     },
     {
         role: "Software Developer",
@@ -147,8 +148,8 @@ export const employers: Employer[] = [
         bullets: [
             "Built and maintained the full data pipeline from Social Media APIs (Facebook, Twitter GNIP, Reddit) through to business insights reporting.",
             "Led a near-shore development team in Romania.",
-            "Stack: Scala/Java, MongoDB, PostgreSQL, ActiveMQ, Akka, Linux, Rackspace IaaS.",
         ],
+        stack: ["Scala/Java", "MongoDB", "PostgreSQL", "ActiveMQ", "Akka", "Linux", "Rackspace IaaS"],
     },
     {
         role: "Software Developer",
@@ -159,13 +160,14 @@ export const employers: Employer[] = [
             "Started my career maintaining and extending a Java 6 codebase in the process industry — end-to-end: requirements, build, test.",
             "Built DevOps automation with Docker, Jenkins, Rundeck, and Nexus; automated TEST environment rollouts used company-wide.",
             "Improved and automated Cucumber test suite, delivering major quality and developer experience gains.",
-            "Stack: Java 6, Spring, Turbine, Velocity, PostgreSQL, MS SQL, Oracle, Git, Scrum, Jenkins, Docker, Rundeck, Cucumber",
         ],
+        stack: ["Java 6", "Spring", "Turbine", "Velocity", "PostgreSQL", "MS SQL", "Oracle", "Git", "Scrum", "Jenkins", "Docker", "Rundeck", "Cucumber"],
     },
 ]
 
 export type Project = {
     title: string
+    client: string
     company: string
     period: string
     description: string
@@ -176,20 +178,22 @@ export type Project = {
 export const projects: Project[] = [
     {
         title: "DevOps Engineer — Belastingdienst",
+        client: "Belastingdienst",
         company: "Dojoo.io",
         period: "April 2025 – Present",
         description:
             "Greenfield system for new tax legislation — designed to become a reusable blueprint for future regulatory implementations across the department.",
         bullets: [
-            "Collaboration with the Solution Architect and team on a solid building block for future regulatory implementation.",
+            "Collaborated with the Solution Architect and team on a solid building block for future regulatory implementation.",
             "Led a team effort to get high code quality verified by SonarQube and SIG measurements.",
-            "Built OTA environment for the team on OpenShift with performing Tekton pipelines and ArgoCD featurebranch deployments.",
-            "Conforming to organizational Golden Path for software delivery including Observablitiy, Security and Integration best practices.",
+            "Built a DTAP environment for the team on OpenShift with fast Tekton pipelines and ArgoCD feature branch deployments.",
+            "Conformed to the organizational Golden Path for software delivery including Observability, Security and Integration best practices.",
         ],
         tech: ["Java 21", "Quarkus", "Camunda", "GitOps", "MQ", "OpenShift", "Tekton", "ArgoCD"],
     },
     {
         title: "Tech Lead / Solution Architect IAM — DICTU",
+        client: "DICTU",
         company: "Dojoo.io",
         period: "June 2022 – May 2025",
         description:
@@ -203,15 +207,16 @@ export const projects: Project[] = [
     },
     {
         title: "Backend Java Developer — Schiphol Airport",
+        client: "Schiphol Airport",
         company: "Opinity B.V.",
         period: "August 2019 – February 2021",
         description:
-            "NoSQL Database migration for a critical operational data platform at Amsterdam Airport Schiphol.",
+            "NoSQL database migration for a critical operational data platform at Amsterdam Airport Schiphol.",
         bullets: [
-            "Refactored the Java EE datalayer for a number of supporting applications to swap Tamino XML store to Marklogic.",
-            "Given guidance to the team to automate deployment of a high-availability MarkLogic cluster with Ansible.",
+            "Refactored the Java EE data layer for a number of supporting applications to swap Tamino XML store to MarkLogic.",
+            "Guided the team in automating deployment of a high-availability MarkLogic cluster with Ansible.",
         ],
-        tech: ["Java 8", "JavaEE", "Camel", "MarkLogic", "Ansible", "XML", "XQuery"],
+        tech: ["Java 8", "Java EE", "Camel", "MarkLogic", "Ansible", "XML", "XQuery"],
     },
 ]
 
@@ -308,4 +313,4 @@ export const profile: Profile = {
  * the statically exported HTML. Decode client-side only (see ObfuscatedEmail).
  * To change: btoa("new@address.tld") in a browser console.
  */
-export const EMAIL_ENCODED = "bWFpbEBqYXNwZXJ0aW1tZXIubmw="
+export const EMAIL_ENCODED = "Y29udGFjdEBqYXNwZXJ0aW1tZXIubmw="

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Hero } from 'portfolio-jasper'
 
-// The portrait is hardcoded to /img/jasper.jpg, which only the site serves.
+// The portrait is hardcoded to /img/jasper.webp, which only the site serves.
 // A neutral placeholder stands in for it here.
 const PORTRAIT =
   'data:image/svg+xml,' +

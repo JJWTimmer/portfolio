@@ -4,10 +4,10 @@
   "pkg": "portfolio-jasper",
   "globalName": "PortfolioJasper",
   "buildCmd": "npm run build:components",
-  "cssEntry": "out/_next/static/chunks/3b7qn81ie5l88.css",
+  "cssEntry": "out/_next/static/chunks/1co8u8b9fo7q-.css",
   "extraFonts": [
-    "out/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff",
-    "out/_next/static/media/GeistMonoVF-s.p.1lv5tp2fpjxdz.woff"
+    "out/_next/static/media/GeistVF-s.p.43_g6m08bs_u1.woff2",
+    "out/_next/static/media/GeistMonoVF.p.2l5mud_vsr1rz.woff2"
   ],
   "overrides": {
     "NavHeader": {
@@ -35,7 +35,7 @@
       "cardMode": "column",
       "viewport": "1280x900"
     },
-    "Ticker": {
+    "ClientLine": {
       "cardMode": "column"
     },
     "TimelineArchive": {

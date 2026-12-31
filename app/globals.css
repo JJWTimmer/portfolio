@@ -3,9 +3,19 @@
 @tailwind utilities;
 
 body {
-  color: #e2e8f0;
-  background: #0f172a;
+  color: theme("colors.slate.200");
+  background: theme("colors.slate.900");
   font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  color: theme("colors.slate.900");
+  background: theme("colors.amber.400");
+}
+
+:focus-visible {
+  outline: 2px solid theme("colors.sky.400");
+  outline-offset: 2px;
 }
 
 @layer utilities {
@@ -15,6 +25,11 @@ body {
   .font-mono-geist {
     font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
   }
+}
+
+/* Long words must not push the page sideways at large font sizes. */
+h1, h2, h3 {
+  overflow-wrap: anywhere;
 }
 
 section[id] {
@@ -27,21 +42,4 @@ section[id] {
     linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
   background-size: 64px 64px;
-}
-
-@keyframes ticker-scroll {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-
-.ticker-track {
-  animation: ticker-scroll 42s linear infinite;
-}
-
-.ticker-track:hover {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ticker-track { animation: none; }
 }

@@ -1,11 +1,7 @@
-import { employers } from "@/lib/data"
+import { employers, LAYERS } from "@/lib/data"
 import JobEntry from "./JobEntry"
 
-const ACCENTS = [
-  { text: "text-emerald-400", border: "border-emerald-400" },
-  { text: "text-amber-400", border: "border-amber-400" },
-  { text: "text-sky-400", border: "border-sky-400" },
-]
+const ACCENTS = [LAYERS.skill, LAYERS.tech, LAYERS.platform]
 
 function startYear(period: string) {
   const m = period.match(/\b(19|20)\d{2}\b/)
@@ -21,7 +17,7 @@ export default function ExperienceBand() {
         const left = i % 2 === 0
         const year = (
           <div
-            className={`font-mono-geist text-[62px] leading-[0.9] font-medium tracking-tighter ${accent.text} opacity-90 ${left ? "md:text-right" : ""}`}
+            className={`font-mono-geist text-[60px] leading-[0.9] font-medium tracking-tighter ${accent.text} opacity-90 ${left ? "md:text-right" : ""}`}
             style={{ color: "transparent", WebkitTextStroke: "1px currentColor" }}
             aria-hidden="true"
           >
@@ -36,13 +32,15 @@ export default function ExperienceBand() {
               period={job.period}
               location={job.location}
               bullets={job.bullets}
+              stack={job.stack}
+              accent={accent.bg}
             />
           </div>
         )
         return (
           <div
             key={`${job.company}-${job.period}`}
-            className={`grid gap-x-7 items-start ${left ? "md:grid-cols-[132px_minmax(0,1fr)]" : "md:grid-cols-[minmax(0,1fr)_132px]"}`}
+            className={`grid gap-x-7 gap-y-3 items-start ${left ? "md:grid-cols-[minmax(132px,auto)_minmax(0,1fr)]" : "md:grid-cols-[minmax(0,1fr)_minmax(132px,auto)]"}`}
           >
             <div className={left ? "md:order-1" : "md:order-2"}>{year}</div>
             <div className={left ? "md:order-2" : "md:order-1"}>{entry}</div>
