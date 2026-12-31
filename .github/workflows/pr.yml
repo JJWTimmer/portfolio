@@ -27,5 +27,5 @@ jobs:
       - run: npm run typecheck
       - name: Check email is not in static output
         run: |
-          ! grep -r "mail@" out/
+          ! grep -rF "@jaspertimmer.nl" out/
       - run: npm run build:components

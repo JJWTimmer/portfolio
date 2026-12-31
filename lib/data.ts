@@ -67,9 +67,9 @@ export const skills: Skill[] = [
     {name: "SQL", level: "Expert", years: 13, layer: "skill"},
     {name: "NoSQL", level: "Advanced", years: 12, layer: "skill"},
     {name: "AI assistants && LLM/Agents/RAG", level: "Advanced", years: 1, layer: "skill"},
-    {name: "BPMN", level: "Intermediate", years: 12, layer: "skill"},
-    {name: "GraphQL", level: "inUse", years: 12, layer: "skill"},
+    {name: "BPMN", level: "Intermediate", years: 1, layer: "skill"},
     {name: "Lowcode/Nocode", level: "inUse", years: 2, layer: "skill"},
+    {name: "GraphQL", level: "inUse", years: 1, layer: "skill"},
 ]
 
 export type Employer = {
@@ -83,8 +83,8 @@ export type Employer = {
 
 export const employers: Employer[] = [
     {
-        role: "Senior Software Engineer",
-        company: "Dojoo.io (Nederland Eet Groep B.V.)",
+        role: "Senior Software Engineer, Dojoo.io",
+        company: "Nederland Eet Groep B.V.",
         period: "March 2022 – Present",
         location: "Zwolle",
         bullets: [
@@ -94,8 +94,8 @@ export const employers: Employer[] = [
         ],
     },
     {
-        role: "Senior Java Backend Developer",
-        company: "Homie / Nederland Eet Groep B.V.",
+        role: "Senior Java Backend Developer, Homie",
+        company: "Nederland Eet Groep B.V.",
         period: "October 2021 – Present",
         location: "Zwolle",
         bullets: [
@@ -186,8 +186,8 @@ export const projects: Project[] = [
         bullets: [
             "Collaborated with the Solution Architect and team on a solid building block for future regulatory implementation.",
             "Led a team effort to get high code quality verified by SonarQube and SIG measurements.",
-            "Built a DTA(P) environment for the team on OpenShift with fast Tekton pipelines and ArgoCD feature branch deployments.",
-            "Followed the organizational Golden Path for software delivery including Observability, Security and Integration best practices.",
+            "Built a DTAP environment for the team on OpenShift with fast Tekton pipelines and ArgoCD feature branch deployments.",
+            "Conformed to the organizational Golden Path for software delivery including Observability, Security and Integration best practices.",
         ],
         tech: ["Java 21", "Quarkus", "Camunda", "GitOps", "MQ", "OpenShift", "Tekton", "ArgoCD"],
     },
@@ -313,4 +313,4 @@ export const profile: Profile = {
  * the statically exported HTML. Decode client-side only (see ObfuscatedEmail).
  * To change: btoa("new@address.tld") in a browser console.
  */
-export const EMAIL_ENCODED = "bWFpbEBqYXNwZXJ0aW1tZXIubmw="
+export const EMAIL_ENCODED = "Y29udGFjdEBqYXNwZXJ0aW1tZXIubmw="

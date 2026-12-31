@@ -12,7 +12,7 @@ export function Default() {
         gitlab="https://gitlab.com/jjwtimmer"
         bitbucket="https://bitbucket.org/jjwtimmer"
         linkedin="https://linkedin.com/in/jjwtimmer"
-        emailEncoded="bWFpbEBqYXNwZXJ0aW1tZXIubmw="
+        emailEncoded="Y29udGFjdEBqYXNwZXJ0aW1tZXIubmw="
       />
     </div>
   )
