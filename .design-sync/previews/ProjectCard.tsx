@@ -6,13 +6,14 @@ export function Default() {
       title="DevOps Engineer — Belastingdienst"
       company="Dojoo.io"
       period="April 2025 – Present"
-      description="Greenfield system for new tax legislation — designed to become a reusable blueprint for future regulatory implementations across the organisation."
+      description="Greenfield system for new tax legislation — designed to become a reusable blueprint for future regulatory implementations across the department."
       bullets={[
-        'Defined the system architecture: event-driven, modular, built for reuse by teams that don’t yet exist.',
-        'Made key early decisions on process orchestration (Camunda BPM), API boundaries, and GitOps delivery model that now shape how other teams onboard.',
-        'First modules consistently on schedule, high code quality verified by SonarQube and SIG measurements.',
+        'Collaborated with the Solution Architect and team on a solid building block for future regulatory implementation.',
+        'Led a team effort to get high code quality verified by SonarQube and SIG measurements.',
+        'Built a DTAP environment for the team on OpenShift with fast Tekton pipelines and ArgoCD feature branch deployments.',
+        'Conformed to the organizational Golden Path for software delivery including Observability, Security and Integration best practices.',
       ]}
-      tech={['OpenShift', 'Quarkus', 'Camunda', 'ArgoCD', 'Tekton', 'GitOps']}
+      tech={['Java 21', 'Quarkus', 'Camunda', 'GitOps', 'MQ', 'OpenShift', 'Tekton', 'ArgoCD']}
     />
   )
 }

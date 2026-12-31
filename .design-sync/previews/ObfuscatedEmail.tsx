@@ -25,12 +25,3 @@ export function Display() {
     </div>
   )
 }
-
-// What visitors see before the address is decoded, or without JavaScript.
-export function Placeholder() {
-  return (
-    <div style={wrap}>
-      <ObfuscatedEmail encoded="" className="font-mono-geist text-sm text-slate-400" />
-    </div>
-  )
-}
